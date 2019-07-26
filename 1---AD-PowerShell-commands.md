@@ -20,4 +20,9 @@ $myVar = '*test*'
 `Get-ADUser -Filter {name -like $mvVar} -Properties name | Select-Object Name`
 
 Move ADUser to another Organization Unit
+
 `Move-ADObject -Identity "OU=ManagedGroups,DC=Fabrikam,DC=Com" -TargetPath "OU=Managed,DC=Fabrikam,DC=Com"`
+
+Force GP-Update 
+
+"Invoke-GPUpdate –RandomDelayInMinutes 0"
