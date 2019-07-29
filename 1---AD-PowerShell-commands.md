@@ -5,6 +5,20 @@
 
 `Get-ADPrincipalGroupMembership username | select name`
 
+
+# Get Distribution Group Members (For Exchange cmdlet syntax) 
+
+`Get-DistributionGroupMember -Identity "Name of DG"`
+
+
+# Remove member from Distribution Group (For Exchange cmdlet syntax) 
+
+Remove-DistributionGroupMember -Identity "Western Regional Office" -Member "Ian Gomez"
+
+
+
+
+
 name
 ----
 Domain Users
